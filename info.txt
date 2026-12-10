@@ -1,0 +1,6 @@
+GitHub Repository URL: https://github.com/vivaldhy/pt-ultrajaya-final-project (Ganti dengan link repo GitHub Anda)
+Live Vercel URL: https://pt-ultrajaya-final-project.vercel.app (Ganti dengan link Vercel Anda)
+Approved Original Homepage URL: https://www.ultrajaya.co.id/
+Custom Domain Name: https://www.vivaldhy.site/
+Student Name: Vivaldhy
+Student ID (NIM): 2581034

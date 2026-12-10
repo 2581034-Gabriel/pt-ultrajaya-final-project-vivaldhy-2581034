@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 92" width="100" height="92">
+  <!-- Outer White Triangle Border -->
+  <polygon points="50,3 97,89 3,89" fill="#ffffff"/>
+  <!-- Inner Deep Navy/Royal Blue Triangle -->
+  <polygon points="50,10 91,85 9,85" fill="#001489"/>
+  <!-- Bright Red Circle Dot (Top Center) -->
+  <circle cx="50" cy="36" r="8.5" fill="#ff0000"/>
+  <!-- Stylized White 'U' Monogram -->
+  <path d="M 27 45 L 41 45 L 41 62 C 41 66.5 44.5 70 50 70 C 55.5 70 59 66.5 59 62 L 59 45 L 73 45 L 73 63 C 73 72.5 66 76 55 76 L 45 76 C 34 76 27 72.5 27 63 Z" fill="#ffffff"/>
+  <!-- Inner Vertical Stem under the Red Dot -->
+  <rect x="44" y="47" width="12" height="20" rx="5.5" fill="#ffffff"/>
+  <!-- Bottom-Left Horizontal Hook Tail of 'J' -->
+  <path d="M 55 76 L 55 79.5 C 55 81.5 53 82.5 50 82.5 L 25 82.5 C 22.8 82.5 21 80.8 21 78.8 C 21 76.8 22.8 75.2 25 75.2 L 36 75.2" fill="#ffffff"/>
+</svg>

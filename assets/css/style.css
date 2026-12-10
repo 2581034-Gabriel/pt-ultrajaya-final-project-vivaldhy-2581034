@@ -1,0 +1,52 @@
+/* Custom styles matching vivaldhy.site & PT Ultrajaya Final Project */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+.ultrajaya-topbar {
+    background: linear-gradient(90deg, #cce9f7 0%, #7cc4ea 35%, #2496d4 75%, #0082c8 100%);
+}
+
+/* Slide 1: MOO VIBE Blue Polka Dot Hero */
+.hero-slide-moovibe {
+    background-color: #1e88e5;
+    background-image: 
+        radial-gradient(rgba(255, 255, 255, 0.14) 1.5px, transparent 1.5px),
+        linear-gradient(135deg, #1b7fd4 0%, #2492eb 50%, #1976d2 100%);
+    background-size: 16px 16px, 100% 100%;
+}
+
+/* Slide 2: DAUN RASA Pink-to-Orange Sunset Gradient Hero */
+.hero-slide-daunrasa {
+    background: linear-gradient(115deg, #ef5388 0%, #f46b7b 45%, #f79256 80%, #f9a84d 100%);
+}
+
+/* Slide 3: ULTRA MILK Corporate Heritage Hero */
+.hero-slide-ultramilk {
+    background: linear-gradient(125deg, #003b73 0%, #1565c0 55%, #2188d9 100%);
+}
+
+.text-shadow-hero {
+    text-shadow: 0 3px 10px rgba(0, 40, 95, 0.25);
+}
+
+.text-shadow-pink {
+    text-shadow: 0 3px 10px rgba(157, 23, 77, 0.28);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}

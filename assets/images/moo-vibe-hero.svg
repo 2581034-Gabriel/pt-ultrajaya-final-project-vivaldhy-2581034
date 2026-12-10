@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="spotBeam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.7"/>
+      <stop offset="60%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1e88e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pinkFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8d4"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="pinkSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="chocoFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d6a374"/>
+      <stop offset="100%" stop-color="#b87b48"/>
+    </linearGradient>
+    <linearGradient id="chocoSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a16236"/>
+      <stop offset="100%" stop-color="#7c4722"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="20" x2="360" y2="330" stroke="#ffffff" stroke-width="2" opacity="0.25"/>
+  <line x1="160" y1="0" x2="560" y2="350" stroke="#ffffff" stroke-width="1.5" opacity="0.2"/>
+  <line x1="420" y1="0" x2="640" y2="190" stroke="#ffffff" stroke-width="2" opacity="0.25"/>
+  <polygon points="155,0 315,0 385,430 85,430" fill="url(#spotBeam)"/>
+  <ellipse cx="330" cy="425" rx="260" ry="38" fill="url(#floorGlow)"/>
+  <polygon points="555,55 540,78 552,78 543,100 568,72 555,72" fill="#e5ff00"/>
+  <polygon points="95,45 84,62 93,62 86,78 105,57 95,57" fill="#e5ff00"/>
+  <path d="M235 45 L240 58 L253 63 L240 68 L235 81 L230 68 L217 63 L230 58 Z" fill="#ffffff" opacity="0.85"/>
+  <path d="M510 155 L513 163 L521 166 L513 169 L510 177 L507 169 L499 166 L507 163 Z" fill="#ffffff" opacity="0.85"/>
+
+  <g transform="translate(115, 105) rotate(-5)">
+    <ellipse cx="95" cy="315" rx="85" ry="14" fill="#0f172a" opacity="0.28"/>
+    <polygon points="18,48 52,32 52,295 18,308" fill="url(#pinkSide)"/>
+    <polygon points="52,32 168,38 168,305 52,295" fill="url(#pinkFront)"/>
+    <polygon points="18,48 52,32 108,8 55,20" fill="#fbcfe8"/>
+    <polygon points="52,32 168,38 145,12 108,8" fill="#f9a8d4"/>
+    <polygon points="55,20 145,12 145,4 55,11" fill="#f472b6"/>
+    <ellipse cx="122" cy="21" rx="16" ry="6" fill="#1d4ed8"/>
+    <rect x="106" y="13" width="32" height="8" rx="3" fill="#2563eb"/>
+    <ellipse cx="122" cy="13" rx="16" ry="5" fill="#60a5fa"/>
+    <text x="110" y="138" font-family="Arial Black, sans-serif" font-size="27" font-weight="900" fill="#1e293b" text-anchor="middle" letter-spacing="1">MOO</text>
+    <text x="110" y="168" font-family="Arial Black, sans-serif" font-size="27" font-weight="900" fill="#1e293b" text-anchor="middle" letter-spacing="1">VIBE</text>
+    <rect x="65" y="192" width="90" height="26" rx="13" fill="#ffffff"/>
+    <text x="110" y="210" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#db2777" text-anchor="middle">Stroberi</text>
+  </g>
+
+  <g transform="translate(365, 92) rotate(5)">
+    <ellipse cx="95" cy="322" rx="88" ry="14" fill="#0f172a" opacity="0.28"/>
+    <polygon points="20,46 56,30 56,298 20,312" fill="url(#chocoSide)"/>
+    <polygon points="56,30 174,36 174,308 56,298" fill="url(#chocoFront)"/>
+    <polygon points="20,46 56,30 112,6 58,18" fill="#e6be9a"/>
+    <polygon points="56,30 174,36 150,10 112,6" fill="#d6a374"/>
+    <polygon points="58,18 150,10 150,2 58,10" fill="#b87b48"/>
+    <ellipse cx="126" cy="19" rx="16" ry="6" fill="#1d4ed8"/>
+    <rect x="110" y="11" width="32" height="8" rx="3" fill="#2563eb"/>
+    <ellipse cx="126" cy="11" rx="16" ry="5" fill="#60a5fa"/>
+    <text x="115" y="138" font-family="Arial Black, sans-serif" font-size="27" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">MOO</text>
+    <text x="115" y="168" font-family="Arial Black, sans-serif" font-size="27" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">VIBE</text>
+    <rect x="68" y="192" width="94" height="26" rx="13" fill="#ffffff"/>
+    <text x="115" y="210" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#7c4722" text-anchor="middle">Cokelat</text>
+  </g>
+</svg>

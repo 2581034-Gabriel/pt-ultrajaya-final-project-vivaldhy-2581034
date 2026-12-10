@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480">
+  <defs>
+    <linearGradient id="leciFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbcfe8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="leciSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="manggaFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="manggaSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="lycheeGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="65%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#9f1239"/>
+    </radialGradient>
+    <radialGradient id="mangoGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </radialGradient>
+  </defs>
+
+  <g transform="translate(30, 12)">
+    <ellipse cx="95" cy="48" rx="92" ry="44" fill="#ffffff"/>
+    <polygon points="135,84 162,108 158,76" fill="#ffffff"/>
+    <text x="95" y="36" font-family="Arial Black, sans-serif" font-size="14" font-weight="900" fill="#e11d48" text-anchor="middle">RASA</text>
+    <text x="95" y="66" font-family="Arial Black, sans-serif" font-size="30" font-weight="900" fill="#e11d48" text-anchor="middle">LECI</text>
+  </g>
+
+  <g transform="translate(475, 42)">
+    <ellipse cx="95" cy="44" rx="92" ry="38" fill="#ffffff"/>
+    <polygon points="48,74 28,96 68,78" fill="#ffffff"/>
+    <text x="95" y="34" font-family="Arial Black, sans-serif" font-size="13" font-weight="900" fill="#f97316" text-anchor="middle">RASA</text>
+    <text x="95" y="58" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#f97316" text-anchor="middle">MANGGA</text>
+  </g>
+
+  <g transform="translate(185, 118)">
+    <ellipse cx="92" cy="312" rx="88" ry="15" fill="#7c2d12" opacity="0.22"/>
+    <polygon points="18,32 52,18 52,295 18,308" fill="url(#leciSide)"/>
+    <polygon points="52,18 168,26 168,305 52,295" fill="url(#leciFront)"/>
+    <polygon points="18,32 52,18 168,26 134,40" fill="#fce7f3"/>
+    <ellipse cx="92" cy="28" rx="16" ry="6" fill="#eab308"/>
+    <rect x="76" y="21" width="32" height="7" rx="3" fill="#fde047"/>
+    <ellipse cx="92" cy="21" rx="16" ry="5" fill="#fef08a"/>
+    <text x="110" y="138" font-family="Arial Black, sans-serif" font-size="31" font-weight="900" fill="#fef08a" stroke="#78350f" stroke-width="1.5" text-anchor="middle">daun</text>
+    <text x="110" y="172" font-family="Arial Black, sans-serif" font-size="31" font-weight="900" fill="#fef08a" stroke="#78350f" stroke-width="1.5" text-anchor="middle">rasa</text>
+    <text x="110" y="210" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#881337" text-anchor="middle">Rasa Leci</text>
+    <text x="110" y="252" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#9f1239" text-anchor="middle">200 ml</text>
+  </g>
+
+  <g transform="translate(382, 102)">
+    <ellipse cx="92" cy="316" rx="88" ry="15" fill="#7c2d12" opacity="0.22"/>
+    <polygon points="18,32 52,18 52,298 18,312" fill="url(#manggaSide)"/>
+    <polygon points="52,18 170,26 170,308 52,298" fill="url(#manggaFront)"/>
+    <polygon points="18,32 52,18 170,26 136,40" fill="#fef9c3"/>
+    <ellipse cx="94" cy="28" rx="16" ry="6" fill="#ca8a04"/>
+    <rect x="78" y="21" width="32" height="7" rx="3" fill="#facc15"/>
+    <ellipse cx="94" cy="21" rx="16" ry="5" fill="#fef08a"/>
+    <text x="111" y="140" font-family="Arial Black, sans-serif" font-size="31" font-weight="900" fill="#fef08a" stroke="#78350f" stroke-width="1.5" text-anchor="middle">daun</text>
+    <text x="111" y="174" font-family="Arial Black, sans-serif" font-size="31" font-weight="900" fill="#fef08a" stroke="#78350f" stroke-width="1.5" text-anchor="middle">rasa</text>
+    <text x="111" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="800" fill="#78350f" text-anchor="middle">Rasa Mangga</text>
+    <text x="111" y="254" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#92400e" text-anchor="middle">200 ml</text>
+  </g>
+
+  <g transform="translate(20, 355)">
+    <circle cx="52" cy="52" r="46" fill="url(#lycheeGrad)"/>
+    <circle cx="38" cy="36" r="6" fill="#fda4af" opacity="0.5"/>
+    <circle cx="116" cy="76" r="24" fill="url(#lycheeGrad)"/>
+    <circle cx="109" cy="68" r="3.5" fill="#fda4af" opacity="0.5"/>
+  </g>
+
+  <g transform="translate(555, 345)">
+    <ellipse cx="52" cy="58" rx="46" ry="56" transform="rotate(-18 52 58)" fill="url(#mangoGrad)"/>
+    <ellipse cx="38" cy="38" rx="12" ry="18" transform="rotate(-18 38 38)" fill="#fef9c3" opacity="0.45"/>
+  </g>
+</svg>
